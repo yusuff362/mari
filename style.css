@@ -1,0 +1,120 @@
+*{ 
+    margin: 0%;
+    padding: 0%;
+}
+.section-1{
+    background: linear-gradient(rgba(0, 0, 0, 0.123)),url(farm.jpeg);
+    background-position: center;
+    background-size: cover;
+    padding-top: 50px;
+    background-repeat: no-repeat;
+height: 641px;
+}
+.sub-section-1{
+    border: 2px ,solid white;
+    border-width: 2px,solid rgba(0, 0, 0, 0.692) ;
+    width: 400px;
+    border-radius: 10px;
+    height: 450px;
+    background: linear-gradient(to left,rgba(0, 0, 0, 0.445),rgba(255, 255, 255, 0.089));
+    margin-left: 450px;
+    padding-top: 50px;
+}
+.sub-section-1 h2{
+    color: white;
+    font-family: arial;
+    margin-left: 30px;
+}
+.sub-section-1 p{
+    color: rgba(255, 255, 255, 0.877);
+    font-family: arial;
+    margin-left: 30px;
+    margin-top: 20px;
+}
+.inputer{
+    display: flex;
+    margin-top: 30px;
+}
+.inputer input{
+    display: flex;
+    height: 40px;
+    width: 300px;
+    border-color: white;
+    border-radius: 10px;
+    background-color: rgba(0, 0, 0, 0.13);
+    margin-left: 30px;
+}
+.inputer img{
+    height: 30px;
+    margin-top: 10px;
+    margin-left: 10px;
+}
+.password{
+    display: flex;
+}
+.password input{
+    display: flex;
+    height: 40px;
+    width: 300px;
+    margin-top: 20px;
+    border-color: white;
+    border-radius: 10px;
+    background-color: rgba(0, 0, 0, 0.13);
+    margin-left: 30px; 
+}
+.password img{
+    height: 30px;
+    margin-top: 30px; 
+    margin-left: 10px;
+}
+.checkbox{
+    display: flex;
+    margin-top: 20px;
+    margin-left: 30px;
+    gap: 10px;
+}
+.checkbox h3{
+color: white;
+font-family: arial;font-size: 15px;
+
+}
+button{
+    cursor: pointer;
+    width: 300px;
+    height: 40px;
+    margin-left: 30px;
+    margin-top: 30px;
+    background:linear-gradient(to left,green,rgb(247, 226, 39));
+    border-radius: 10px;
+border: none;
+color: white;
+font-size: 20px;
+font-weight: bold;
+}
+.picker{
+    color: white;
+    margin-left: 60px;
+    font-size: 15px;
+    font-family: arial;
+    margin-top: 10px;
+}
+.spanner{
+    color: rgb(2, 22, 2);
+    cursor: pointer;
+}
+.lastly{
+    font-family: arial;
+text-align: center;
+padding-top: 30px;
+color: white;
+
+}/* Responsiveness */
+/* Mobile L-425px max-width */
+@media (max-width: 425px){
+    .sub-section-1{
+        margin-left: 10px;
+    }
+}
+
+
+
